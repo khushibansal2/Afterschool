@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>After-School Camps</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: linear-gradient(to bottom right, #e0f7fa, #e1f5fe);
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #2196f3, #1e88e5);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background: #1976d2;
+      padding: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd54f;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 3rem 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 1.25rem;
+      padding: 2rem;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease-in-out;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card i {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: #1e88e5;
+    }
+
+    .card h2 {
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+      color: #1565c0;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      background: #bbdefb;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #333;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      nav {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>After-School Camps</h1>
+    <p>Empowering students beyond the classroom</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#activities">Activities</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#enroll">Enroll</a>
+  </nav>
+
+  <main>
+    <div class="card">
+      <i class="fas fa-lightbulb"></i>
+      <h2>Why Camps?</h2>
+      <p>After-school camps create a safe, enriching environment for students to explore their interests and develop new skills.</p>
+    </div>
+
+    <div class="card" id="activities">
+      <i class="fas fa-paint-brush"></i>
+      <h2>Diverse Activities</h2>
+      <p>Our programs include arts, crafts, coding, music, storytelling, fitness, and mindfulness—something for every child.</p>
+    </div>
+
+    <div class="card" id="benefits">
+      <i class="fas fa-heart"></i>
+      <h2>Benefits</h2>
+      <p>Improves focus, enhances creativity, builds social skills, and keeps students engaged in positive pursuits post-school.</p>
+    </div>
+
+    <div class="card" id="enroll">
+      <i class="fas fa-calendar-check"></i>
+      <h2>How to Enroll</h2>
+      <p>Register online via the school portal or connect with our campus activity coordinator for more information.</p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 After-School Camps Initiative. All rights reserved.
+  </footer>
+</body>
+</html>
